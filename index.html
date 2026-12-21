@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="모닝브리프">
+<title>산업 모닝브리프 2026년 12월 21일 (월)</title>
+<style>
+:root{--bg:#f4f5f7;--card:#fff;--text:#1a1d21;--muted:#6b7280;--line:#e5e7eb;
+--up:#d62d2d;--down:#1f5fd1;--flat:#6b7280;--accent:#0f766e;}
+@media (prefers-color-scheme:dark){:root{--bg:#111315;--card:#1b1e22;--text:#e8eaed;
+--muted:#9aa0a6;--line:#2c3036;--up:#ff6b6b;--down:#6ea8ff;--flat:#9aa0a6;--accent:#2dd4bf;}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.55;
+font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif;}
+.wrap{max-width:1080px;margin:0 auto;padding:24px 16px 48px}
+header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 16px}
+h1{font-size:1.6rem;margin:0}
+.date{color:var(--muted);font-size:.95rem}
+section{margin-top:28px}
+h2{font-size:1.1rem;margin:0 0 12px}
+.summary{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--accent);
+border-radius:12px;padding:16px 20px}
+.mline{margin:0 0 6px;font-weight:600}
+.pick{padding:14px 0 4px;border-top:1px solid var(--line);margin-top:10px}
+.pick-sector{font-size:.8rem;color:var(--accent);font-weight:700;margin-bottom:2px}
+.pick-title{color:var(--text);font-weight:700;font-size:1.05rem;text-decoration:none}
+.pick-title:hover{text-decoration:underline;color:var(--accent)}
+.pick .src{display:block;font-size:.78rem;color:var(--muted);margin-bottom:6px}
+.term,.why{margin:4px 0;font-size:.92rem}
+.why{background:var(--bg);border-radius:8px;padding:6px 10px}
+.terms{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:8px 16px;margin:0;padding:0;list-style:none}
+.terms li{font-size:.9rem;padding:6px 0;border-top:1px solid var(--line)}
+.terms small{color:var(--muted)}
+details.card > summary{cursor:pointer;font-weight:700;font-size:1.1rem}
+.term details{display:inline}
+.term details summary{display:inline;cursor:pointer;color:var(--accent);font-size:.82rem}
+.term .full{margin:6px 0;font-size:.85rem;color:var(--muted);white-space:pre-line}
+.srcname{color:var(--muted);font-weight:400}
+.tag{display:inline-block;font-size:.72rem;font-weight:400;color:var(--accent);
+border:1px solid var(--accent);border-radius:999px;padding:0 8px;margin-left:8px;vertical-align:middle}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.card .name{font-size:.9rem;color:var(--muted)}
+.card .value{font-size:1.55rem;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.card .unit{font-size:.85rem;font-weight:400;color:var(--muted);margin-left:2px}
+.chg{font-size:.92rem;font-weight:600;font-variant-numeric:tabular-nums}
+.up{color:var(--up)} .down{color:var(--down)} .flat{color:var(--flat)}
+.spark{display:block;width:100%;height:auto;margin-top:8px}
+.spark polyline{fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
+.spark .area{fill:currentColor;opacity:.12;stroke:none}
+.spark circle{fill:currentColor}
+.spark-empty{margin-top:8px;font-size:.8rem;color:var(--muted)}
+.meta{font-size:.75rem;color:var(--muted);margin-top:4px}
+.meta.note{color:var(--text);opacity:.75}
+.card.nodata .value{color:var(--muted);font-size:1.1rem;font-weight:600}
+.news{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:12px}
+.sector{font-size:1rem;margin:22px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+.sector small{color:var(--muted);font-weight:400;font-size:.85rem}
+.news h3{font-size:1rem;margin:0 0 6px}
+.news h3 small{color:var(--muted);font-weight:400}
+.news ul{list-style:none;margin:0;padding:0}
+.news li{padding:8px 0;border-top:1px solid var(--line)}
+.news li:first-child{border-top:none}
+.news a{color:var(--text);text-decoration:none;font-weight:600}
+.news a:hover{text-decoration:underline;color:var(--accent)}
+.news .src{display:block;font-size:.78rem;color:var(--muted)}
+.empty{color:var(--muted);font-size:.9rem}
+footer{margin-top:36px;font-size:.78rem;color:var(--muted)}
+@media (max-width:520px){
+ h1{font-size:1.3rem}
+ .grid{grid-template-columns:1fr 1fr;gap:8px}
+ .card{padding:12px}
+ .card .value{font-size:1.2rem}
+ .news{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+<header>
+  <h1>📊 산업 모닝브리프</h1>
+  <div class="date">2026년 12월 21일 (월) · 07:15 기준</div>
+</header>
+
+<section>
+  <h2>오늘의 브리핑 <span class="tag">AI가 고른 기사 · qwen2.5:1.5b</span></h2>
+  <div class="summary">
+    <p class="mline">📈 시장 지표는 나스닥(+1.92%), S&amp;P500(+1.46%), KOSDAQ(+0.47%) 순으로 올랐고, 금(-1.52%), WTI 유가(-1.01%), KOSPI(-0.06%) 순으로 내렸습니다.</p>
+    <p class="mline">📦 11월 수출(전년 같은 달 대비)은 반도체 457.7억 달러(+228.0%), 승용차 58.9억 달러(-2.6%), 선박 23.2억 달러(+71.0%), 리튬이온 배터리 4.6억 달러(+6.6%)입니다.</p>
+    
+    <div class="pick">
+      <div class="pick-sector">🌐 거시경제</div>
+      <a class="pick-title" href="https://news.google.com/rss/articles/CBMifkFVX3lxTE9uT2IwLVI5dS1PTnVIUVRJaGd5bjhtM2xWRENCU1Q4c2JzSnRuODA4Nl9jSm9mN2FCTWQ1NDVDcndPSGFSRDFEWFJOb0x4N084WFFtMXUyNDlxRTEzNEdaQkRaOWI4VlUzamk3Umk3MWxTUzlDcXYteHpFMW5EUQ?oc=5" target="_blank" rel="noopener noreferrer">[똑똑한 사람되기] 트럼프 레임덕 위기에 몰렸다…왜?</a>
+      <span class="src">네이버 프리미엄콘텐츠 · 12-21 06:34</span>
+      
+      
+      <div class="term">📙 <b>위기</b> <small class="srcname">(<a href="https://ko.wikipedia.org/wiki/%EC%9C%84%EA%B8%B0" target="_blank" rel="noopener noreferrer">위키백과</a>)</small>: 위기(危機)는 안전, 경제, 정치, 사회, 환경 등의 측면에서 개인, 조직, 지역 사회 또는 사회 전체에 불안정하고 위험한 상황을 초래하거나 초래할 수 있는 돌발적인 사건이다. 영어의 위기(crisis)는 그리스어의 크리시스에서 유래하였다.
+        
+      </div>
+      
+      
+      
+    </div>
+    
+    <div class="pick">
+      <div class="pick-sector">🚢 조선·방산·항공</div>
+      <a class="pick-title" href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iMFAtSXpiYjEyaGxRa1NJYmI0eVp3ZGRqTUFub25ORmQ0WGcwVDY0SExuQm5ua0F1Zk5nRlZoWE53ZmZFT3JucHFkT2hlQXFxSzUtdFFLNFlveEVSLVMxcERNdw?oc=5" target="_blank" rel="noopener noreferrer">韓조선업 실적 퀀텀점프의 해, ‘마스가’ 美시장 확대도 본격화 [2026 산업 결산]</a>
+      <span class="src">쿠키뉴스 · 12-21 06:00</span>
+      <p class="term">📘 <b>조선업</b>: 배를 만드는 산업이에요. 우리나라는 세계 최고 수준의 조선 강국이에요.</p><p class="term">📘 <b>실적</b>: 회사가 일정 기간 동안 얼마나 팔고 얼마나 벌었는지의 성적표예요. 영업이익은 본업으로 번 이익이에요.</p><p class="term">📘 <b>마스가</b>: 우리나라가 미국의 조선업을 다시 키우는 것을 돕기로 한 한미 조선 협력 프로젝트예요.</p>
+      
+      
+      
+    </div>
+    
+    <div class="pick">
+      <div class="pick-sector">💾 반도체·전자부품</div>
+      <a class="pick-title" href="https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjZkdjWllXMjVVZ3g3alhRbHJwV3I3SDNkX1UwOU5jYnhSb0ktcGJSNUpKcUlERTVwU1A4WjdOT0x3VXlIVzZLWWdFdXZvNTha?oc=5" target="_blank" rel="noopener noreferrer">美 상원, AI 반도체 수출 규제법 통과…中 첨단 반도체 접근 제한</a>
+      <span class="src">블루밍비트 · 12-21 06:50</span>
+      <p class="term">📘 <b>AI</b>: 사람처럼 배우고 판단하도록 만든 컴퓨터 기술이에요. AI를 돌리려면 고성능 반도체가 많이 필요해요.</p><p class="term">📘 <b>반도체</b>: 컴퓨터와 스마트폰의 두뇌와 기억 장치 역할을 하는 작은 전자 칩이에요. 우리나라 수출 1위 품목이에요.</p><p class="term">📘 <b>수출 통제</b>: 첨단 반도체처럼 중요한 물건을 특정 나라에 팔지 못하게 막는 것이에요.</p>
+      
+      <p class="why">💡 <b>왜 중요할까?</b> 반도체 경기가 좋으면 우리나라 수출과 코스피가 함께 좋아지는 경우가 많아요.</p>
+      
+    </div>
+    
+  </div>
+</section>
+
+<section>
+  <h2>시장 지표</h2>
+  <div class="grid">
+  
+  
+  <div class="card">
+    <div class="name">원/달러 환율</div>
+    <div class="value">1,344.4<span class="unit">원</span></div>
+    <div class="chg up">▲ 5.6 (+0.42%)</div>
+    <svg class="spark up" viewBox="0 0 200 48" role="img" aria-label="최근 22일 추이, 최저 1,311.7, 최고 1,353.2"><polygon class="area" points="4.0,48 4.0,21.7 13.1,12.6 22.3,15.8 31.4,14.1 40.6,13.8 49.7,13.3 58.9,24.9 68.0,32.1 77.1,28.8 86.3,30.6 95.4,39.5 104.6,40.0 113.7,44.0 122.9,38.6 132.0,38.8 141.1,30.3 150.3,32.8 159.4,32.9 168.6,15.9 177.7,4.0 186.9,17.9 196.0,12.5 196.0,48"/><polyline points="4.0,21.7 13.1,12.6 22.3,15.8 31.4,14.1 40.6,13.8 49.7,13.3 58.9,24.9 68.0,32.1 77.1,28.8 86.3,30.6 95.4,39.5 104.6,40.0 113.7,44.0 122.9,38.6 132.0,38.8 141.1,30.3 150.3,32.8 159.4,32.9 168.6,15.9 177.7,4.0 186.9,17.9 196.0,12.5" vector-effect="non-scaling-stroke"/><circle cx="196.0" cy="12.5" r="3"/></svg>
+    <div class="meta">30일 최저 1,311.7 · 최고 1,353.2 · 기준 12/20</div>
+    
+  </div>
+  
+
+  
+  <div class="card">
+    <div class="name">KOSPI</div>
+    <div class="value">5,150.48<span class="unit">pt</span></div>
+    <div class="chg down">▼ 3.18 (-0.06%)</div>
+    <svg class="spark up" viewBox="0 0 200 48" role="img" aria-label="최근 23일 추이, 최저 4,697.51, 최고 5,518.27"><polygon class="area" points="4.0,48 4.0,26.0 12.7,22.5 21.5,35.6 30.2,43.5 38.9,29.0 47.6,44.0 56.4,43.3 65.1,33.4 73.8,18.5 82.5,15.4 91.3,12.3 100.0,4.0 108.7,17.5 117.5,18.3 126.2,13.3 134.9,16.5 143.6,12.1 152.4,26.1 161.1,22.9 169.8,28.8 178.5,27.3 187.3,21.8 196.0,21.9 196.0,48"/><polyline points="4.0,26.0 12.7,22.5 21.5,35.6 30.2,43.5 38.9,29.0 47.6,44.0 56.4,43.3 65.1,33.4 73.8,18.5 82.5,15.4 91.3,12.3 100.0,4.0 108.7,17.5 117.5,18.3 126.2,13.3 134.9,16.5 143.6,12.1 152.4,26.1 161.1,22.9 169.8,28.8 178.5,27.3 187.3,21.8 196.0,21.9" vector-effect="non-scaling-stroke"/><circle cx="196.0" cy="21.9" r="3"/></svg>
+    <div class="meta">30일 최저 4,697.51 · 최고 5,518.27 · 기준 12/18</div>
+    
+  </div>
+  
+
+  
+  <div class="card">
+    <div class="name">KOSDAQ</div>
+    <div class="value">746.92<span class="unit">pt</span></div>
+    <div class="chg up">▲ 3.46 (+0.47%)</div>
+    <svg class="spark up" viewBox="0 0 200 48" role="img" aria-label="최근 23일 추이, 최저 635.45, 최고 756.13"><polygon class="area" points="4.0,48 4.0,34.9 12.7,27.6 21.5,40.6 30.2,44.0 38.9,33.9 47.6,39.0 56.4,37.3 65.1,19.6 73.8,10.5 82.5,12.1 91.3,11.9 100.0,4.0 108.7,18.8 117.5,20.2 126.2,12.8 134.9,14.4 143.6,11.4 152.4,20.0 161.1,11.3 169.8,9.2 178.5,11.8 187.3,8.2 196.0,7.1 196.0,48"/><polyline points="4.0,34.9 12.7,27.6 21.5,40.6 30.2,44.0 38.9,33.9 47.6,39.0 56.4,37.3 65.1,19.6 73.8,10.5 82.5,12.1 91.3,11.9 100.0,4.0 108.7,18.8 117.5,20.2 126.2,12.8 134.9,14.4 143.6,11.4 152.4,20.0 161.1,11.3 169.8,9.2 178.5,11.8 187.3,8.2 196.0,7.1" vector-effect="non-scaling-stroke"/><circle cx="196.0" cy="7.1" r="3"/></svg>
+    <div class="meta">30일 최저 635.45 · 최고 756.13 · 기준 12/18</div>
+    
+  </div>
+  
+
+  
+  <div class="card">
+    <div class="name">나스닥</div>
+    <div class="value">24,888.18<span class="unit">pt</span></div>
+    <div class="chg up">▲ 468.00 (+1.92%)</div>
+    <svg class="spark up" viewBox="0 0 200 48" role="img" aria-label="최근 22일 추이, 최저 22,617.73, 최고 24,888.18"><polygon class="area" points="4.0,48 4.0,12.1 13.1,21.8 22.3,44.0 31.4,18.1 40.6,24.3 49.7,26.9 58.9,17.4 68.0,11.2 77.1,5.6 86.3,7.5 95.4,6.0 104.6,16.4 113.7,22.7 122.9,19.2 132.0,18.5 141.1,31.4 150.3,26.9 159.4,31.8 168.6,35.4 177.7,29.4 186.9,12.2 196.0,4.0 196.0,48"/><polyline points="4.0,12.1 13.1,21.8 22.3,44.0 31.4,18.1 40.6,24.3 49.7,26.9 58.9,17.4 68.0,11.2 77.1,5.6 86.3,7.5 95.4,6.0 104.6,16.4 113.7,22.7 122.9,19.2 132.0,18.5 141.1,31.4 150.3,26.9 159.4,31.8 168.6,35.4 177.7,29.4 186.9,12.2 196.0,4.0" vector-effect="non-scaling-stroke"/><circle cx="196.0" cy="4.0" r="3"/></svg>
+    <div class="meta">30일 최저 22,617.73 · 최고 24,888.18 · 기준 12/18</div>
+    
+  </div>
+  
+
+  
+  <div class="card">
+    <div class="name">S&amp;P500</div>
+    <div class="value">7,301.33<span class="unit">pt</span></div>
+    <div class="chg up">▲ 104.73 (+1.46%)</div>
+    <svg class="spark down" viewBox="0 0 200 48" role="img" aria-label="최근 22일 추이, 최저 6,893.46, 최고 7,405.98"><polygon class="area" points="4.0,48 4.0,10.4 13.1,22.0 22.3,42.7 31.4,17.2 40.6,20.0 49.7,21.4 58.9,12.5 68.0,8.8 77.1,4.1 86.3,4.4 95.4,4.0 104.6,12.5 113.7,18.3 122.9,15.6 132.0,15.5 141.1,32.1 150.3,30.5 159.4,36.9 168.6,44.0 177.7,37.7 186.9,20.3 196.0,12.2 196.0,48"/><polyline points="4.0,10.4 13.1,22.0 22.3,42.7 31.4,17.2 40.6,20.0 49.7,21.4 58.9,12.5 68.0,8.8 77.1,4.1 86.3,4.4 95.4,4.0 104.6,12.5 113.7,18.3 122.9,15.6 132.0,15.5 141.1,32.1 150.3,30.5 159.4,36.9 168.6,44.0 177.7,37.7 186.9,20.3 196.0,12.2" vector-effect="non-scaling-stroke"/><circle cx="196.0" cy="12.2" r="3"/></svg>
+    <div class="meta">30일 최저 6,893.46 · 최고 7,405.98 · 기준 12/18</div>
+    
+  </div>
+  
+
+  
+  <div class="card">
+    <div class="name">WTI 유가</div>
+    <div class="value">80.69<span class="unit">달러</span></div>
+    <div class="chg down">▼ 0.82 (-1.01%)</div>
+    <svg class="spark down" viewBox="0 0 200 48" role="img" aria-label="최근 22일 추이, 최저 76.08, 최고 86.99"><polygon class="area" points="4.0,48 4.0,17.7 13.1,17.9 22.3,15.0 31.4,29.0 40.6,22.1 49.7,16.1 58.9,18.3 68.0,20.8 77.1,6.1 86.3,4.0 95.4,13.6 104.6,18.1 113.7,23.8 122.9,21.2 132.0,22.3 141.1,22.6 150.3,39.9 159.4,38.7 168.6,44.0 177.7,35.7 186.9,24.1 196.0,27.1 196.0,48"/><polyline points="4.0,17.7 13.1,17.9 22.3,15.0 31.4,29.0 40.6,22.1 49.7,16.1 58.9,18.3 68.0,20.8 77.1,6.1 86.3,4.0 95.4,13.6 104.6,18.1 113.7,23.8 122.9,21.2 132.0,22.3 141.1,22.6 150.3,39.9 159.4,38.7 168.6,44.0 177.7,35.7 186.9,24.1 196.0,27.1" vector-effect="non-scaling-stroke"/><circle cx="196.0" cy="27.1" r="3"/></svg>
+    <div class="meta">30일 최저 76.08 · 최고 86.99 · 기준 12/18</div>
+    
+  </div>
+  
+
+  
+  <div class="card">
+    <div class="name">금</div>
+    <div class="value">3,677.9<span class="unit">달러</span></div>
+    <div class="chg down">▼ 56.7 (-1.52%)</div>
+    <svg class="spark down" viewBox="0 0 200 48" role="img" aria-label="최근 22일 추이, 최저 3,515.4, 최고 3,801.8"><polygon class="area" points="4.0,48 4.0,12.4 13.1,20.2 22.3,44.0 31.4,25.0 40.6,37.5 49.7,41.2 58.9,26.7 68.0,23.0 77.1,28.3 86.3,21.1 95.4,8.3 104.6,6.6 113.7,6.4 122.9,4.7 132.0,4.0 141.1,11.8 150.3,12.1 159.4,19.7 168.6,12.9 177.7,26.8 186.9,13.4 196.0,21.3 196.0,48"/><polyline points="4.0,12.4 13.1,20.2 22.3,44.0 31.4,25.0 40.6,37.5 49.7,41.2 58.9,26.7 68.0,23.0 77.1,28.3 86.3,21.1 95.4,8.3 104.6,6.6 113.7,6.4 122.9,4.7 132.0,4.0 141.1,11.8 150.3,12.1 159.4,19.7 168.6,12.9 177.7,26.8 186.9,13.4 196.0,21.3" vector-effect="non-scaling-stroke"/><circle cx="196.0" cy="21.3" r="3"/></svg>
+    <div class="meta">30일 최저 3,515.4 · 최고 3,801.8 · 기준 12/18</div>
+    
+  </div>
+  
+
+  </div>
+</section>
+
+<section>
+  <h2>금리 · 무역</h2>
+  <div class="grid">
+  
+  
+  <div class="card">
+    <div class="name">한국 기준금리</div>
+    <div class="value">3.25<span class="unit">%</span></div>
+    <div class="chg flat">- 0.00%p</div>
+    <svg class="spark up" viewBox="0 0 200 48" role="img" aria-label="최근 31일 추이, 최저 3.00, 최고 3.25"><polygon class="area" points="4.0,48 4.0,44.0 10.4,44.0 16.8,44.0 23.2,44.0 29.6,44.0 36.0,44.0 42.4,44.0 48.8,44.0 55.2,4.0 61.6,4.0 68.0,4.0 74.4,4.0 80.8,4.0 87.2,4.0 93.6,4.0 100.0,4.0 106.4,4.0 112.8,4.0 119.2,4.0 125.6,4.0 132.0,4.0 138.4,4.0 144.8,4.0 151.2,4.0 157.6,4.0 164.0,4.0 170.4,4.0 176.8,4.0 183.2,4.0 189.6,4.0 196.0,4.0 196.0,48"/><polyline points="4.0,44.0 10.4,44.0 16.8,44.0 23.2,44.0 29.6,44.0 36.0,44.0 42.4,44.0 48.8,44.0 55.2,4.0 61.6,4.0 68.0,4.0 74.4,4.0 80.8,4.0 87.2,4.0 93.6,4.0 100.0,4.0 106.4,4.0 112.8,4.0 119.2,4.0 125.6,4.0 132.0,4.0 138.4,4.0 144.8,4.0 151.2,4.0 157.6,4.0 164.0,4.0 170.4,4.0 176.8,4.0 183.2,4.0 189.6,4.0 196.0,4.0" vector-effect="non-scaling-stroke"/><circle cx="196.0" cy="4.0" r="3"/></svg>
+    <div class="meta">30일 최저 3.00 · 최고 3.25 · 기준 12/18 · 출처 한국은행</div>
+    <div class="meta note">최근 변경 2026-11-26: 3.00% → 3.25%</div>
+  </div>
+  
+
+  
+  <div class="card">
+    <div class="name">국고채 3년</div>
+    <div class="value">3.543<span class="unit">%</span></div>
+    <div class="chg up">▲ 0.033%p</div>
+    <svg class="spark down" viewBox="0 0 200 48" role="img" aria-label="최근 23일 추이, 최저 3.475, 최고 3.766"><polygon class="area" points="4.0,48 4.0,8.1 12.7,10.9 21.5,21.0 30.2,23.7 38.9,21.3 47.6,29.2 56.4,23.8 65.1,15.1 73.8,16.6 82.5,14.0 91.3,7.7 100.0,4.0 108.7,7.4 117.5,12.5 126.2,15.5 134.9,21.3 143.6,23.0 152.4,33.0 161.1,32.6 169.8,36.3 178.5,44.0 187.3,39.2 196.0,34.7 196.0,48"/><polyline points="4.0,8.1 12.7,10.9 21.5,21.0 30.2,23.7 38.9,21.3 47.6,29.2 56.4,23.8 65.1,15.1 73.8,16.6 82.5,14.0 91.3,7.7 100.0,4.0 108.7,7.4 117.5,12.5 126.2,15.5 134.9,21.3 143.6,23.0 152.4,33.0 161.1,32.6 169.8,36.3 178.5,44.0 187.3,39.2 196.0,34.7" vector-effect="non-scaling-stroke"/><circle cx="196.0" cy="34.7" r="3"/></svg>
+    <div class="meta">30일 최저 3.475 · 최고 3.766 · 기준 12/18 · 출처 한국은행</div>
+    
+  </div>
+  
+
+  
+  <div class="card">
+    <div class="name">원/달러 매매기준율</div>
+    <div class="value">1,349.9<span class="unit">원</span></div>
+    <div class="chg down">▼ 0.9 (-0.07%)</div>
+    <svg class="spark up" viewBox="0 0 200 48" role="img" aria-label="최근 23일 추이, 최저 1,315.2, 최고 1,350.8"><polygon class="area" points="4.0,48 4.0,17.5 12.7,26.1 21.5,26.5 30.2,19.2 38.9,8.7 47.6,12.1 56.4,11.8 65.1,13.1 73.8,14.9 82.5,23.2 91.3,33.3 100.0,31.8 108.7,37.5 117.5,41.6 126.2,44.0 134.9,42.2 143.6,38.6 152.4,39.1 161.1,25.7 169.8,36.9 178.5,21.0 187.3,4.0 196.0,5.0 196.0,48"/><polyline points="4.0,17.5 12.7,26.1 21.5,26.5 30.2,19.2 38.9,8.7 47.6,12.1 56.4,11.8 65.1,13.1 73.8,14.9 82.5,23.2 91.3,33.3 100.0,31.8 108.7,37.5 117.5,41.6 126.2,44.0 134.9,42.2 143.6,38.6 152.4,39.1 161.1,25.7 169.8,36.9 178.5,21.0 187.3,4.0 196.0,5.0" vector-effect="non-scaling-stroke"/><circle cx="196.0" cy="5.0" r="3"/></svg>
+    <div class="meta">30일 최저 1,315.2 · 최고 1,350.8 · 기준 12/18 · 출처 한국은행</div>
+    <div class="meta note">서울 외환시장 기준이라 위의 &#39;원/달러 환율&#39;(국제 시세, 뉴욕 마감 기준)과 다를 수 있어요.</div>
+  </div>
+  
+
+  
+  <div class="card">
+    <div class="name">반도체 수출</div>
+    <div class="value">457.7<span class="unit">억 달러</span></div>
+    <div class="chg up">▲ 318.1 (전년 같은 달 대비 +228.00%)</div>
+    <svg class="spark up" viewBox="0 0 200 48" role="img" aria-label="최근 12일 추이, 최저 164.0, 최고 457.7"><polygon class="area" points="4.0,48 4.0,43.6 21.5,44.0 38.9,39.8 56.4,32.4 73.8,32.0 91.3,26.3 108.7,20.6 126.2,21.8 143.6,14.3 161.1,7.6 178.5,11.8 196.0,4.0 196.0,48"/><polyline points="4.0,43.6 21.5,44.0 38.9,39.8 56.4,32.4 73.8,32.0 91.3,26.3 108.7,20.6 126.2,21.8 143.6,14.3 161.1,7.6 178.5,11.8 196.0,4.0" vector-effect="non-scaling-stroke"/><circle cx="196.0" cy="4.0" r="3"/></svg>
+    <div class="meta">12개월 최저 164.0 · 최고 457.7 · 기준 2026년 11월 · 출처 관세청</div>
+    <div class="meta note">수입 121.4억 달러 · 무역수지 +336.3억 달러</div>
+  </div>
+  
+
+  
+  <div class="card">
+    <div class="name">승용차 수출</div>
+    <div class="value">58.9<span class="unit">억 달러</span></div>
+    <div class="chg down">▼ 1.6 (전년 같은 달 대비 -2.60%)</div>
+    <svg class="spark up" viewBox="0 0 200 48" role="img" aria-label="최근 12일 추이, 최저 36.4, 최고 63.6"><polygon class="area" points="4.0,48 4.0,15.3 21.5,13.1 38.9,31.4 56.4,8.1 73.8,11.6 91.3,16.9 108.7,4.0 126.2,10.3 143.6,44.0 161.1,13.7 178.5,7.8 196.0,10.9 196.0,48"/><polyline points="4.0,15.3 21.5,13.1 38.9,31.4 56.4,8.1 73.8,11.6 91.3,16.9 108.7,4.0 126.2,10.3 143.6,44.0 161.1,13.7 178.5,7.8 196.0,10.9" vector-effect="non-scaling-stroke"/><circle cx="196.0" cy="10.9" r="3"/></svg>
+    <div class="meta">12개월 최저 36.4 · 최고 63.6 · 기준 2026년 11월 · 출처 관세청</div>
+    <div class="meta note">수입 14.4억 달러 · 무역수지 +44.5억 달러</div>
+  </div>
+  
+
+  
+  <div class="card">
+    <div class="name">선박 수출</div>
+    <div class="value">23.2<span class="unit">억 달러</span></div>
+    <div class="chg up">▲ 9.6 (전년 같은 달 대비 +71.00%)</div>
+    <svg class="spark down" viewBox="0 0 200 48" role="img" aria-label="최근 12일 추이, 최저 15.8, 최고 35.3"><polygon class="area" points="4.0,48 4.0,18.4 21.5,31.1 38.9,33.3 56.4,23.1 73.8,22.9 91.3,26.2 108.7,21.8 126.2,13.8 143.6,44.0 161.1,4.0 178.5,27.2 196.0,28.8 196.0,48"/><polyline points="4.0,18.4 21.5,31.1 38.9,33.3 56.4,23.1 73.8,22.9 91.3,26.2 108.7,21.8 126.2,13.8 143.6,44.0 161.1,4.0 178.5,27.2 196.0,28.8" vector-effect="non-scaling-stroke"/><circle cx="196.0" cy="28.8" r="3"/></svg>
+    <div class="meta">12개월 최저 15.8 · 최고 35.3 · 기준 2026년 11월 · 출처 관세청</div>
+    <div class="meta note">수입 2.7억 달러 · 무역수지 +20.5억 달러</div>
+  </div>
+  
+
+  
+  <div class="card">
+    <div class="name">리튬이온 배터리 수출</div>
+    <div class="value">4.6<span class="unit">억 달러</span></div>
+    <div class="chg up">▲ 0.3 (전년 같은 달 대비 +6.60%)</div>
+    <svg class="spark up" viewBox="0 0 200 48" role="img" aria-label="최근 12일 추이, 최저 3.0, 최고 5.4"><polygon class="area" points="4.0,48 4.0,19.0 21.5,44.0 38.9,32.3 56.4,4.0 73.8,34.0 91.3,22.3 108.7,30.7 126.2,34.0 143.6,44.0 161.1,32.3 178.5,27.3 196.0,17.3 196.0,48"/><polyline points="4.0,19.0 21.5,44.0 38.9,32.3 56.4,4.0 73.8,34.0 91.3,22.3 108.7,30.7 126.2,34.0 143.6,44.0 161.1,32.3 178.5,27.3 196.0,17.3" vector-effect="non-scaling-stroke"/><circle cx="196.0" cy="17.3" r="3"/></svg>
+    <div class="meta">12개월 최저 3.0 · 최고 5.4 · 기준 2026년 11월 · 출처 관세청</div>
+    <div class="meta note">수입 6.8억 달러 · 무역수지 -2.1억 달러</div>
+  </div>
+  
+
+  
+  </div>
+</section>
+
+<section>
+  <h2>섹터별 뉴스 <span class="date">(최근 24시간)</span></h2>
+  
+  <h3 class="sector">🌐 거시경제 <small>18건</small></h3>
+  <div class="news">
+  
+    <div class="card">
+      <h3>기준금리 <small>3건</small></h3>
+      
+      <ul>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE9uT2IwLVI5dS1PTnVIUVRJaGd5bjhtM2xWRENCU1Q4c2JzSnRuODA4Nl9jSm9mN2FCTWQ1NDVDcndPSGFSRDFEWFJOb0x4N084WFFtMXUyNDlxRTEzNEdaQkRaOWI4VlUzamk3Umk3MWxTUzlDcXYteHpFMW5EUQ?oc=5" target="_blank" rel="noopener noreferrer">[똑똑한 사람되기] 트럼프 레임덕 위기에 몰렸다…왜?</a>
+        <span class="src">네이버 프리미엄콘텐츠 · 12-21 06:34</span></li>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxNRUtHWUtNYjBxbUFpazdDSkdMXzFDN0tOZWRfXzVIZWpWWVVsR254c1lzdEtka0JKQmxHQ0V6SWhsQW5ZdWNlQlR4cTI3N2gzc3lPWkdsMEZHdUFXMUR6Tmt0djBvdW9oeGRsVkdtaHBmVmRiWUIxWWUtRDU0M2pSZw?oc=5" target="_blank" rel="noopener noreferrer">[목멱칼럼]대출을 묶었더니 이자가 뛰었다</a>
+        <span class="src">이데일리 · 12-21 05:00</span></li>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE0zRXRjSjRsNEtjUHl0VU5SUzNHMVVrNmI0WUZYUi1YM3JwOGkzYWNkZ3BnNlBORXo2UnFXelh4N1lhU3JPUWd3b3RFSFppcVNWT2VCV2wtUThSbzlHRVFPc21TenZtaFRkanZjYllpVE10d2paQWfSAWZBVV95cUxQa3hkLUhPUEw0UEJzTXF3LTVzVHZxMFUyaWdBWDhlSkE4cVFpY0tNYWJLekhJTFItR2hENVI5aUc3Z2s2ckotLUdVRm5yMHhXUVE2UXR1R2Q0Ymhpc09aUlVUUU1DNmc?oc=5" target="_blank" rel="noopener noreferrer">“물가잡기 급하다”… 美-유럽-日 ‘긴축의 시대’</a>
+        <span class="src">동아일보 · 12-21 00:30</span></li>
+      
+      </ul>
+      
+    </div>
+  
+    <div class="card">
+      <h3>환율 <small>3건</small></h3>
+      
+      <ul>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxOaGZ4TlFUVm9vajVTZnBvYmRDS0o0RF9SS2xhS2lpZ19QcGFfUWtWNmFQQk51TEhaWlFEMzlYUFpvRUwxZUZKdXZSb1hOSXRnOW9qVmtKdk5pYW5helRTZ1pRTTJXMjNPYzZoY09FZVptaFVSQVc3V2RZZi1XNXhCa0VFTjJSdG_SAZsBQVVfeXFMTjVIeXN6M1NOdkczcElpNm1ic3p0c3dyeXBVa1dqQVhZWUZsLXRXMncxVko4MWVKLUpqNHN2RXdfZFY4N0xSSTZ1Y0VkTjBrNU5BOEIyREFxRTdCYnl0ZmNqQ0FrRGJ1UzlwTV8xNFFOanMwLTluNnA1QndLMW5leURPNGFtUW4ydUdJbXJ5VWs1bEhlcnZOM2hTS3M?oc=5" target="_blank" rel="noopener noreferrer">[단독] 환율 200원 내리자 매각 측 ‘버티기’… VIG, 에어프레미아 인수 협상 중단</a>
+        <span class="src">Chosunbiz · 12-21 06:00</span></li>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMickFVX3lxTE1kY3h3WjRrd2NpQ1pCaTl5TERnTlNTV0hKbk8yM2ExZ0FSMFgwSnBMRlBFWGkzU0JTWVdZOEJXNGxpLVRqcF9XejFpenRQc1c5ajZ5S0F0b18zcUk4TG1odE9aQUlrMl9INk4zWVRUdXVCdw?oc=5" target="_blank" rel="noopener noreferrer">환율 1,500원 뚫고 기름값 고공행진…고비용에 출렁인 여행산업</a>
+        <span class="src">여행신문 · 12-21 00:15</span></li>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uSGVabldtN1BuY01OTmNvS0djSHZrSHRRTU9lNlVFVkF1U0xsY2dPVHpWNTg5VnFOWEZXQjA5czRiVkpiTWhiOWhxTERoTU5seGc?oc=5" target="_blank" rel="noopener noreferrer">[표] 외국환율고시표</a>
+        <span class="src">매일경제 마켓 · 12-20 17:30</span></li>
+      
+      </ul>
+      
+    </div>
+  
+    <div class="card">
+      <h3>국제유가 <small>3건</small></h3>
+      
+      <ul>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qY0xGd0tnM1VMaFpmSm9jdXJvOUpqT25nelJ3Y1VkRFRhNkt5d0N1ZXVmRHl4QVcwZjVpRGF0NVpRem5aZlJYMkhnMVBfMjIwcGV3MzJOR3FMbTFKakE?oc=5" target="_blank" rel="noopener noreferrer">전국 주유소 기름값 31주 연속 하락...서울 5주째 1800원대</a>
+        <span class="src">뉴스투데이 · 12-20 16:16</span></li>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xdFJHWGs5U0Z2NFIxWDE3RWZVUVhkU04zTVBTZjJrWVd5OFlucndfUnY4QmNEMmNZWU1MUzdHcGRieXZhSW53bUxTdmdsN3pkSkJLczdXZVdEbjA?oc=5" target="_blank" rel="noopener noreferrer">강원지역 기름값 29주 연속 하락</a>
+        <span class="src">강원일보 · 12-20 12:38</span></li>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE1jdWR2NDJjdlN2enE1cld3R2J1NTdhTDF0MC1MR3Yzd2JrOVRkQWxpVkZnaGoxb00zNWh5eF9KOTllaWNXRWxzYko3eFZpUzgzYUxlVVY2cHJWYi01ZS1kdGhJSVprdW1IcW1RVE51OVU?oc=5" target="_blank" rel="noopener noreferrer">기름값 7개월 넘게 내리막... 국제유가 하락에 추가 인하 기대</a>
+        <span class="src">시장경제신문 · 12-20 11:46</span></li>
+      
+      </ul>
+      
+    </div>
+  
+    <div class="card">
+      <h3>물가 <small>3건</small></h3>
+      
+      <ul>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxNaWZXNWxvaGR5VFgtNHEzeWxNbm1IMjFSVHBKMUFRNGxkMXJlbG5VNEx2a1hjYU01V0g3V3FLZ3JCZFhfUUVCQzlPOTRQX1lFMF9JVWlMUV9WbTR5dXBoTFZ2d0g0dVBtd25KeENUT3Q1UFFnTDNvak1fbWF0UXdFSWJB?oc=5" target="_blank" rel="noopener noreferrer">[뉴욕증시 주간전망] 연말 &#39;산타 랠리&#39; 올까…23일 PCE 물가 발표에 촉각</a>
+        <span class="src">글로벌이코노믹 · 12-21 06:56</span></li>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Vc05qUkJQa1BMUllPRWc1SXZuYzY4c1p3bzJ0RlpUakZLWFpLbzRENXFHU0NHempNeEJsSnJQaDVWbHBaU21UY0NraTRGdHZqc1NPNWkyUHZ0WXJXMnZjQ0NoWXZpbDQ?oc=5" target="_blank" rel="noopener noreferrer">골드만삭스 부회장 &#34;AI가 물가 낮추려면 수년…연준 당장은 긴축해야&#34;</a>
+        <span class="src">뉴스1 · 12-21 06:52</span></li>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE9UZ00ydzFndnJabC1DeFp2aG1oTEw1U3Z0Y2JRYXAzbVpvM1EwaE52WnVpMG4tS1BoZ2pVcjBqRVlTcnZYakE3cDcwaTdhMEhGWTNGcU5oY3o3anVkTUVuMDlva2lZdWtqdzBVVUJYdGs?oc=5" target="_blank" rel="noopener noreferrer">[뉴욕 주간전망] PCE 등 주요 경제지표에 주목</a>
+        <span class="src">오피니언뉴스 · 12-21 06:40</span></li>
+      
+      </ul>
+      
+    </div>
+  
+    <div class="card">
+      <h3>수출 <small>3건</small></h3>
+      
+      <ul>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE5xXzVOY2diOHZNMGRBcTlZX3RWalFiZmtmQVBGb0VqaEZVM1NweUszMlE0R3pxZ29taGlYUDd4LTl0QjFzODVvRER4Y2RETElGaVNLZm1EcHpaanVRQmp5WE92dXlwOWE2SEY1c1B30gFzQVVfeXFMT0h4Nm9hNmllSXFXUi1SQnZvNDR4b3JoVUt2NFZsYkh0elA4NnJTQzdKdVFlemNoTVFSWFRSUjFpNFFCZUxTMHVMTzNfbEwyemRnQWtVLWR0cTFlX2lhekwybzV0di1rM2xKMTNXb0tDQVlnbw?oc=5" target="_blank" rel="noopener noreferrer">美 상원, 대중 반도체 수출통제 강화법 만장일치 통과</a>
+        <span class="src">한국일보 · 12-21 07:07</span></li>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVRWo5NmpvTVA2aTdpakFaRG5vLXJjTFQwZGg3VW54cDk0TlBlU2ZXdWZkbUJZMlFxek0zWjQ1LVM1dlVGZ2l3MHpQVEIzQjNDQ3VzNA?oc=5" target="_blank" rel="noopener noreferrer">美 상원, ‘中 첨단 칩 수출통제법’ 만장일치 통과⋯하원도 21일 처리 유력</a>
+        <span class="src">이투데이 · 12-21 07:01</span></li>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JMWREcnExX3VzZENXRlhVbUJPRGd0c1o5d3NNakdobHg0cmU5VHAwSnRvaTJybW9vOGFFcG5ZbGlheVFLM0ZkNEdOWQ?oc=5" target="_blank" rel="noopener noreferrer">[2026 산업계 10대 뉴스] 수출 1조달러 시대⋯K산업의 명과 암</a>
+        <span class="src">아이뉴스24 · 12-21 07:00</span></li>
+      
+      </ul>
+      
+    </div>
+  
+    <div class="card">
+      <h3>관세 <small>3건</small></h3>
+      
+      <ul>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFB0TG5VNUY5aWIxckxSUHhhaUw1R2Q4MHJLLThkaG9rOFpTVXhYYm43X0FTaG12Rm5Vd0dFTldEenM2c2RualMtRHRqSFVORjZLeVRkWUgtWWtLSWZQT252ckhDLVBfaUJsMmc?oc=5" target="_blank" rel="noopener noreferrer">[2026년 결산] 관세 장벽과 지정학적 갈등의 파고, K-의료기기 공급망 대전환 시험대로</a>
+        <span class="src">의학신문 · 12-21 06:00</span></li>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMid0FVX3lxTFBmN3otT2xMYWxZX0xTaHJ0OEhka2xJTDV4Q3NSU3liS002OHJKRGU5WVBickVwYkR0a1V6N1RVYjUtRnlUNnNWSFVtb3kwVngxbWwxbVpLV0Z6WUhOazg5ZjlTT2s2SlFENllKWFNYMkhaaV91dnZV?oc=5" target="_blank" rel="noopener noreferrer">대미 무역흑자 1201억달러…산업통상부, 관세 25% 차단 주력</a>
+        <span class="src">AMEET MEDIA · 12-21 04:22</span></li>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFBHcVVPTjZHckZTR3hoUXIyOFNIenMyNnJ4TGRkN002bldIYzUxa3d5N2JvRHQ1QTZpUUJveWF6NEkyWUxfTVBtRndXZnRhdmJTZWFQdzNpS2NIajRqMk1Ua3ZfdGdqRlBxZmxj0gFwQVVfeXFMTzNTMFBxZ08zODJfWTNEM0RQbGlnc0dfM0tVTkxVb2YyQm1pVFA1QTFQdnpzYV9aNFA5bWlSVzZ5RWR5YXpJcTJMSmR4R2I5bHU1SFNON08zOHNjMTU1Y3lqTnRZVjB6LXJqR3JEMXE3eQ?oc=5" target="_blank" rel="noopener noreferrer">韓 역대급 무역흑자의 역설… 다시 꼬여버린 &#39;통상방정식&#39;</a>
+        <span class="src">머니투데이 · 12-21 03:50</span></li>
+      
+      </ul>
+      
+    </div>
+  
+  </div>
+  
+  <h3 class="sector">💾 반도체·전자부품 <small>4건</small></h3>
+  <div class="news">
+  
+    <div class="card">
+      <h3>반도체 <small>3건</small></h3>
+      
+      <ul>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMiS0FVX3lxTE8takd2czZzMFQzQTQyNklTNjBKNHNZOURZM2JOUkxLcGNwSk0wYzJiV0QxeDJKaW10b3NFck1IQzVYVkdsbDhCSG1lRQ?oc=5" target="_blank" rel="noopener noreferrer">[2026 산업결산] 숫자로 본 &#39;2026 반도체·전자&#39;</a>
+        <span class="src">아이뉴스24 · 12-21 07:00</span></li>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjZkdjWllXMjVVZ3g3alhRbHJwV3I3SDNkX1UwOU5jYnhSb0ktcGJSNUpKcUlERTVwU1A4WjdOT0x3VXlIVzZLWWdFdXZvNTha?oc=5" target="_blank" rel="noopener noreferrer">美 상원, AI 반도체 수출 규제법 통과…中 첨단 반도체 접근 제한</a>
+        <span class="src">블루밍비트 · 12-21 06:50</span></li>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMingFBVV95cUxPdE1tM3lyU0thNnVzSl9RbHdEalV0RVE1WTVXM3AzMVB3eTNSNTByb1dSblBHS21mdnFuTHNTWldLdkhsbnlPbGRYOGR6aFB5d0tacEc3dkwzYXFXWDVEV29xeC1kWjU3Z2w1ZGZaR3BDSzl0UG8tUE9vemp3YTZYYXhyV2lSZnpMT21pVHUyZnh5UGNkVVpBQ0U5RzBiQQ?oc=5" target="_blank" rel="noopener noreferrer">엔비디아 사태에 칼 빼든 美의회… AI 반도체 수출 땐 위치까지 추적한다</a>
+        <span class="src">조선일보 · 12-21 06:50</span></li>
+      
+      </ul>
+      
+    </div>
+  
+    <div class="card">
+      <h3>전자부품 <small>1건</small></h3>
+      
+      <ul>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE9NaDkzU2djQVU4VTE4TWIzZW02QXNGSkIxX0VQWHRSNkFLRm13SzRDcVdBeTJyLThfZDdweDBUNUFHY2NDTVZiRHAwQmZ0LW1wU3drS0NlSS0xVzNtNDkxMjR3MzJTd1VTdFBrYlI5b1NRb1nSAXdBVV95cUxPUDlYWjl2VXBLaUJMUy1xeWdqRDhKUmhZQnVXdG9RWWgtajVNUlBtOG5SUGZGUGsxTGIwR0hnVFplZEUyRVZVVWxhNUswWUVqajlNNDdBSF9BYS1pUDdHZlNSZjVmZHFCRmF6SlVaclhVRWRlZDBXbw?oc=5" target="_blank" rel="noopener noreferrer">구리·철 결합한 특수 소재…키스트론, 전자부품 시장서 존재감 확대</a>
+        <span class="src">핀포인트뉴스 · 12-21 00:05</span></li>
+      
+      </ul>
+      
+    </div>
+  
+  </div>
+  
+  <h3 class="sector">🚗 자동차·2차전지 <small>6건</small></h3>
+  <div class="news">
+  
+    <div class="card">
+      <h3>자동차 산업 <small>3건</small></h3>
+      
+      <ul>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE1pa3hzWnB0cDJUdHNDMUo1a1JJX3A1cmhpMm5YU1p4dlptelZ5RFBqa3ZXeDJwNG1ERnd3X2FFLVFvSlpOamRjQTJ5OGZlVnlaWlo3a1lhemJETkhodzlDTktxakg0cDZoYUE?oc=5" target="_blank" rel="noopener noreferrer">[산업의 미래를 비추다, 디스플레이⑥] 화면이 바꾼 산업의 판도…K-디스플레이의 다음 스텝은?</a>
+        <span class="src">월요신문 · 12-21 07:05</span></li>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hWnUtanpEdnFYYlRsMjNla0h0YlpLdVRrYngwVjNBLUxxcnhGcVZyQzBhVTdEcllxNjlLMDJEOE94dVpPcjNRV0dxcU9SanNac2xzM2NKVDJxcHFSWVZXcExyb29GVzA?oc=5" target="_blank" rel="noopener noreferrer">[2027 전망]⑦ 中 공세 맞선 현대차·기아…신차·보조금으로 반격</a>
+        <span class="src">CEO스코어데일리 · 12-21 07:00</span></li>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTFBnUDBDSnl1TjRoS0ZiOE81VVJGUTVYek1jcW45X1lHSFJZUERjUklVenJFY1lRcG1NY3p5RE9CaUJlUEtzRF8yb1RpRXNGb1hBbXY4c1V6YTV0Wm5BUFhDOEYzTjFWUGhEbjFpZ2NyVTFUaW9Q?oc=5" target="_blank" rel="noopener noreferrer">테슬라·중국 전기차 74.9% 장악…현대차그룹, LFP·자율주행 투트랙·EREV 반격</a>
+        <span class="src">파이낸셜포스트 · 12-21 06:30</span></li>
+      
+      </ul>
+      
+    </div>
+  
+    <div class="card">
+      <h3>2차전지 <small>3건</small></h3>
+      
+      <ul>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tQWZUT2lnanY1TWx6Y0pQek90R3N6R2FSTXpQM1NrR2FrR0xrUGVYeHVkbkJWNUVzUUN0TXM0VUhLZXh2Q09CRTg1OUdsY1lJV0VqYXVGNmlFZ9IBWEFVX3lxTE9TTGtGdjkydHU4bWRaZDBBSG56TTdnSW5iMHpjTVR6MVROeW1jay1XbnJwaDlVNFQ4SDl0VGhfeklxYTNvanlpSUk5UG05VkNJRXAyWlZzRWM?oc=5" target="_blank" rel="noopener noreferrer">경북, 반도체·이차전지·로봇 국가사업 직접 설계…내년 국비 확보 승부수</a>
+        <span class="src">아주경제 · 12-21 05:00</span></li>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE03YlNndDE1UTU3eVdYT0RZYmxxNUVVdkQ3QWEwOWFsMkF1YTJSTUx2Y1YtejAxamdQdW4xWU5mc2drV0hIUmlycGNnV2dpQ09hSHVWMEJoMnlrU0h3UWRVMkI4amxLMlkxRmc?oc=5" target="_blank" rel="noopener noreferrer">하나증권, 2차전지 비중확대 의견 제시… ESS 수주 우려 걷혔지만 내년 이익 눈높이는 낮춰야</a>
+        <span class="src">한국면세뉴스 · 12-20 14:36</span></li>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE84QVpKcHE3Vm5tc0xkamFrYl80dkpZSmJVa2RrcUxrT2d5M3A5ZmdaWnFRbkpielV3QjJnRFVFemVlZW43Z1RyS2dlaXZDb25qS1loRUd4NXNhaGNxUE40?oc=5" target="_blank" rel="noopener noreferrer">경북도, 반도체·이차전지·로봇 국비사업 발굴…내년 정부 건의</a>
+        <span class="src">뉴스1 · 12-20 14:23</span></li>
+      
+      </ul>
+      
+    </div>
+  
+  </div>
+  
+  <h3 class="sector">🚢 조선·방산·항공 <small>9건</small></h3>
+  <div class="news">
+  
+    <div class="card">
+      <h3>조선업 <small>3건</small></h3>
+      
+      <ul>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBraGdqTEhoRUxyakZMQTRCSjdfVEtrSkd2d2dwU0FaY0w4TnU4czd6VXdrN3VPdlRWNy1TaE1FNkF0ekgzUEZYa1JOSjZvMUpvbFFJRUpUMHFyU2Y4Sk5rS3RJV1ZCVHo4clZQbQ?oc=5" target="_blank" rel="noopener noreferrer">[초점] 미국 조선업 재건에 K조선 투입…원전까지 한미 산업협력 확대</a>
+        <span class="src">뉴시안 · 12-21 06:39</span></li>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iMFAtSXpiYjEyaGxRa1NJYmI0eVp3ZGRqTUFub25ORmQ0WGcwVDY0SExuQm5ua0F1Zk5nRlZoWE53ZmZFT3JucHFkT2hlQXFxSzUtdFFLNFlveEVSLVMxcERNdw?oc=5" target="_blank" rel="noopener noreferrer">韓조선업 실적 퀀텀점프의 해, ‘마스가’ 美시장 확대도 본격화 [2026 산업 결산]</a>
+        <span class="src">쿠키뉴스 · 12-21 06:00</span></li>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE9EYVEtRU80ODZJbVA1LV81OVh2RG5VMEJkdmtlNEw5NHcwYW5wZC1OaVNDOGVyM05jQTcxV0RvaHRIcW45cE1zMjFCSHlKaWZfeFVHY2ZSbXBYYk9Fa2llZ2RSeWVYRjZuSXhuYQ?oc=5" target="_blank" rel="noopener noreferrer">[울산 조선업 외국인근로자 도입 5년…성과와 과제는]‘고되지만 보상 적은 업종’ 편견 깨야</a>
+        <span class="src">경상일보 · 12-21 00:00</span></li>
+      
+      </ul>
+      
+    </div>
+  
+    <div class="card">
+      <h3>방산 <small>3건</small></h3>
+      
+      <ul>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VSF9QU3E1WXQ0YlUyUFRMWnRFRmI5YjRhbTNjS21kOGJiVWtUazVaV0lVN1FOTUU1UVpqQnJ3RVhMUFlvM3hXbHlPR2x5YlJrWlR1RVNadGZYUQ?oc=5" target="_blank" rel="noopener noreferrer">군함 함께 만든 페루서 상선까지…K조선·방산, 현지 접점 넓힌다</a>
+        <span class="src">파이낸셜뉴스 · 12-21 06:59</span></li>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0SnFiZVV4X05jRWhWb3NvOGpwQmhlSHRvUlFHcVhJbUZsbTRfeUNsSE0ySVlrdjlSWlpEaHZkQ185VFdERXphbTloUzZmVXdWck5iWjlkeXltQdIBWEFVX3lxTE5XWlhsV0t2ZmtPbGZnRFB1VlhlLThERnd3QkFFRWhBZnVMQzI2bTRsa0c4cWZuemp2V2xHOTk4R1p0Y05IT0VHb001ekNKY0g4TWFqRFc0S0c?oc=5" target="_blank" rel="noopener noreferrer">[송년기획-2026 되돌아본 구미시] ② 전자산업에서 반도체·방산·AI로…다시 움직이는 구미 경제</a>
+        <span class="src">아주경제 · 12-21 05:15</span></li>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxPMUdIVTFuNlBZRktHdWpyQXFNSFBhR1k3aFdWN1VRUEJkTmJNX2FxTTVHOWNXbzdPVFBnYW9HQjEtOXRlWGZyYUtFcnoxaXM1cU5PdTVJVHlrWnNVSTZCeVBxRG1iVDFpMHN2ZUVqUXRZbzhKaS1qYW1lcTk1STlrdnhKQkFMQQ?oc=5" target="_blank" rel="noopener noreferrer">[K-방산 수출 주권] KF-21 만든 한국, 수출엔 미국 허가…국산 엔진 2041년</a>
+        <span class="src">글로벌이코노믹 · 12-21 03:35</span></li>
+      
+      </ul>
+      
+    </div>
+  
+    <div class="card">
+      <h3>항공업계 <small>3건</small></h3>
+      
+      <ul>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE42OGNWZHJXUXZ4Z3p2bElUV3FoMGk1OGZwM19JUWI5Q0ZyZTZmRWRPaElaWDJTejFqcGktUmZqSXNTQml3Tmo1U3QtaW9KYjJUSlNTNVVqaHVFWmhwR1EwVTVCcw?oc=5" target="_blank" rel="noopener noreferrer">경남, 미래항공기체 실증센터 개소…미래항공산업 거점 확보</a>
+        <span class="src">쿠키뉴스 · 12-21 03:18</span></li>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZZUFVdksxSElOdzl0dU83QTJSSnl4cktnRnVfQUktQ0dFOWhsX2Y3Z3Y0N0p4ckhXMFBmc0JuYWU0TGM1d2RLOU82TEdTM09lanZ3dG9LcG5VenNHQjFzNtIBYEFVX3lxTE9ZZUFVdksxSElOdzl0dU83QTJSSnl4cktnRnVfQUktQ0dFOWhsX2Y3Z3Y0N0p4ckhXMFBmc0JuYWU0TGM1d2RLOU82TEdTM09lanZ3dG9LcG5VenNHQjFzNg?oc=5" target="_blank" rel="noopener noreferrer">LCC도 통합 수순…내년 항공시장 지각변동</a>
+        <span class="src">연합뉴스 · 12-20 13:25</span></li>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JZWk0OVAxenZZelJmMHk5OEFubms1UFZqUGxuX2lydktxbkgyOFJLSGMzZk1LZ3JqRFRvSEExbUJtM0diME9JMjBUYjREa2F4VmFoc3pFd2x2Y1ZWQnFmbA?oc=5" target="_blank" rel="noopener noreferrer">(단독)항공사에도 스마트안경 금지령…위반 땐 최장 10일 출입정지</a>
+        <span class="src">뉴스토마토 · 12-20 11:14</span></li>
+      
+      </ul>
+      
+    </div>
+  
+  </div>
+  
+  <h3 class="sector">🛒 유통·소비재 <small>4건</small></h3>
+  <div class="news">
+  
+    <div class="card">
+      <h3>유통업계 <small>3건</small></h3>
+      
+      <ul>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zTzd5M1FQMTdLV05kOUJha2x0YUhjbDFMMk1NbktHQ3BaM3ppT2hmb1ZjU3l6UUlCT3FUNXIzSFctQVI1R0xhcG1SNEZ5a3o1VGhmM21pZkM2QTNhX2FR?oc=5" target="_blank" rel="noopener noreferrer">명품·초저가에 지갑 열었다…백화점·다이소 웃고 면세점 울고[2026년 유통결산]②</a>
+        <span class="src">뉴스1 · 12-21 05:30</span></li>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE9acGllSlVSS2xIejM3NUJ4SV84QWE0RzEtVndQUjU3bjUyR19JMzFMeFNYTEhDUUFoR3gzdzh0VngwZEZfYmFqZ0k2dWNEb1VoV3lZeG84Q09OTUxNbGNr?oc=5" target="_blank" rel="noopener noreferrer">홈플러스의 추락, 롯데·신세계의 반등…유통가 명암 갈린 2026년</a>
+        <span class="src">뉴스1 · 12-21 05:30</span></li>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE05TUwzRGctQkhQRWprRWZWM0g5dUluOFM1aVRRQ2FkdEs4OVc5MDQwWFhpMFBtMExYMS04Z20zNTNTeVZKZWxTcERuRC0wdl80dHJtSFNKY0J2czQ4c1VOd0hRZWU?oc=5" target="_blank" rel="noopener noreferrer">[2026결산/유통] 매장 밖으로 번진 유통 전쟁…AI 시대, 누가 고객을 잡을까</a>
+        <span class="src">디지털데일리 · 12-20 17:00</span></li>
+      
+      </ul>
+      
+    </div>
+  
+    <div class="card">
+      <h3>소비 심리 <small>1건</small></h3>
+      
+      <ul>
+      
+        <li><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE1vZ0Y0RHdmTUV5R0ZVZDkxNHR0WlpYVmQxR2dpVWE1M1EtNGU0aENNYkZFVXBjZ01UUjBXNTI5cTNCZC04RWxjWDFYaUMwVFVRZVA5cDk5eWJXdGUyV0d1QU42Y19OczBDeXhBWUln?oc=5" target="_blank" rel="noopener noreferrer">미 소비심리 12월 확정치 56.4…현재 여건 평가 개선</a>
+        <span class="src">팸타임스 FAM Times · 12-20 16:57</span></li>
+      
+      </ul>
+      
+    </div>
+  
+  </div>
+  
+</section>
+
+<section>
+  <details class="card">
+    <summary>📘 오늘 뉴스에 나온 경제 용어 (34개)</summary>
+    <ul class="terms">
+    <li>📘 <b>반도체</b> <small>· 기사 8건</small><br>컴퓨터와 스마트폰의 두뇌와 기억 장치 역할을 하는 작은 전자 칩이에요. 우리나라 수출 1위 품목이에요.</li><li>📘 <b>AI</b> <small>· 기사 5건</small><br>사람처럼 배우고 판단하도록 만든 컴퓨터 기술이에요. AI를 돌리려면 고성능 반도체가 많이 필요해요.</li><li>📘 <b>물가</b> <small>· 기사 3건</small><br>여러 물건과 서비스 가격의 평균 수준이에요.</li><li>📘 <b>환율</b> <small>· 기사 3건</small><br>우리 돈과 다른 나라 돈을 바꾸는 비율이에요. &#39;원/달러 1,340원&#39;은 1달러를 사려면 1,340원이 필요하다는 뜻이에요.</li><li>📘 <b>수출 통제</b> <small>· 기사 3건</small><br>첨단 반도체처럼 중요한 물건을 특정 나라에 팔지 못하게 막는 것이에요.</li><li>📘 <b>수출</b> <small>· 기사 3건</small><br>우리나라에서 만든 물건이나 서비스를 외국에 파는 것이에요.</li><li>📘 <b>2차전지</b> <small>· 기사 3건</small><br>충전해서 여러 번 쓸 수 있는 전지예요. 전기차와 휴대폰에 들어가요.</li><li>📘 <b>조선업</b> <small>· 기사 3건</small><br>배를 만드는 산업이에요. 우리나라는 세계 최고 수준의 조선 강국이에요.</li><li>📘 <b>방산</b> <small>· 기사 3건</small><br>무기와 군 장비를 만드는 산업이에요. 최근 우리나라 무기를 사려는 나라가 늘었어요.</li><li>📘 <b>유통업계</b> <small>· 기사 3건</small><br>물건을 만든 곳에서 소비자에게 전달하는 산업이에요. 마트, 백화점, 편의점, 온라인 쇼핑 등이 있어요.</li><li>📘 <b>긴축</b> <small>· 기사 2건</small><br>금리를 올리거나 돈의 공급을 줄여서 시중에 도는 돈을 줄이는 것이에요. 물가가 너무 오를 때 쓰는 방법이에요.</li><li>📘 <b>관세</b> <small>· 기사 2건</small><br>외국 물건이 나라 안으로 들어올 때 붙이는 세금이에요.</li><li>📘 <b>흑자</b> <small>· 기사 2건</small><br>번 돈이 쓴 돈보다 많은 상태예요. 반대는 적자예요.</li><li>📘 <b>항공업계</b> <small>· 기사 2건</small><br>비행기로 사람과 화물을 나르는 산업이에요. LCC는 가격을 낮춘 저비용항공사를 말해요.</li><li>📘 <b>국제유가</b> <small>· 기사 1건</small><br>원유(석유) 가격이에요. WTI는 미국산 원유의 기준 가격이에요.</li><li>📘 <b>연준</b> <small>· 기사 1건</small><br>미국의 중앙은행이에요. FOMC는 연준이 금리를 정하는 회의예요.</li><li>📘 <b>전자부품</b> <small>· 기사 1건</small><br>스마트폰, 자동차, 가전제품 안에 들어가는 여러 작은 부품들이에요.</li><li>📘 <b>전기차</b> <small>· 기사 1건</small><br>기름 대신 배터리에 저장한 전기로 달리는 자동차예요.</li><li>📘 <b>수주</b> <small>· 기사 1건</small><br>주문을 받는 것이에요. 조선이나 건설에서 &#39;수주했다&#39;는 &#39;일감을 따냈다&#39;는 뜻이에요.</li><li>📘 <b>실적</b> <small>· 기사 1건</small><br>회사가 일정 기간 동안 얼마나 팔고 얼마나 벌었는지의 성적표예요. 영업이익은 본업으로 번 이익이에요.</li><li>📘 <b>마스가</b> <small>· 기사 1건</small><br>우리나라가 미국의 조선업을 다시 키우는 것을 돕기로 한 한미 조선 협력 프로젝트예요.</li><li>📘 <b>소비 심리</b> <small>· 기사 1건</small><br>사람들이 앞으로 돈을 쓸 마음이 있는지를 나타내요. 소비자심리지수가 100보다 높으면 낙관적, 낮으면 비관적이라는 뜻이에요.</li><li>📗 <b>보조금</b> <small>· 기사 1건 · 한국은행 통계용어사전</small><br>보조금이란 정부(비거주자 정부 포함)가 기업의 생산활동 수준이나 생산, 판매 또는 수입한 재화 및 서비스의 양 또는 금액을 기준으로 기업에게 대가없이 제공하는 경상적 지급액을 말함</li><li>📙 <b>기름값(유가)</b> <small>· 기사 4건 · <a href="https://ko.wikipedia.org/wiki/%EC%9C%A0%EA%B0%80" target="_blank" rel="noopener noreferrer">위키백과</a></small><br>유가(油價)는 석유가 매매되는 가격을 말한다. 유가의 기준은 뉴욕상업거래소(NYMEX)에서 미국 오클라호마주 쿠싱(Cushing)으로 팔려가는 WTI의 순간 가격으로 정하거나, 인터컨티넨탈 익스체인지(ICE, 여기에 국제 석유 거래소가 병합되었다)에서…</li><li>📙 <b>결산</b> <small>· 기사 3건 · <a href="https://ko.wikipedia.org/wiki/%EA%B2%B0%EC%82%B0" target="_blank" rel="noopener noreferrer">위키백과</a></small><br>결산(決算, balance)이란 일정한 기간 안에 일어났던 수익(수입)과 비용(지출)을 계산하여 재산상태를 알 수 있도록 서류를 작성하는 일이다. 결산에는 회계상의 결산과 재정상의 결산으로 나뉘며, 보통 회계상에서는 1년을 회계 기간으로 작성한다.</li><li>📙 <b>위기</b> <small>· 기사 1건 · <a href="https://ko.wikipedia.org/wiki/%EC%9C%84%EA%B8%B0" target="_blank" rel="noopener noreferrer">위키백과</a></small><br>위기(危機)는 안전, 경제, 정치, 사회, 환경 등의 측면에서 개인, 조직, 지역 사회 또는 사회 전체에 불안정하고 위험한 상황을 초래하거나 초래할 수 있는 돌발적인 사건이다. 영어의 위기(crisis)는 그리스어의 크리시스에서 유래하였다.</li><li>📙 <b>이자</b> <small>· 기사 1건 · <a href="https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%9E%90" target="_blank" rel="noopener noreferrer">위키백과</a></small><br>이자는 경제학 및 법률 낱말로서 원본인 유동자본(화폐)의 대부로부터 발생하는 얻는 돈으로서, 원본액과 사용기간에 비례하여 일정한 이율에 따라 지급되는 금전 기타의 대체물을 의미한다. 즉, 빌린 돈에 대한 쓴 돈라고 볼 수 있다.</li><li>📙 <b>에어프레미아</b> <small>· 기사 1건 · <a href="https://ko.wikipedia.org/wiki/%EC%97%90%EC%96%B4%ED%94%84%EB%A0%88%EB%AF%B8%EC%95%84" target="_blank" rel="noopener noreferrer">위키백과</a></small><br>에어프레미아는 대한민국의 중장거리 전용 하이브리드(HSC) 항공사로 일본 도쿄, 태국 방콕, 베트남 호치민, 홍콩, 미국 로스앤젤레스, 샌프란시스코, 뉴저지, 하와이 등에 취항했으며 국내 최초의 하이브리드 항공사로 알려져 있다.</li><li>📙 <b>주유소</b> <small>· 기사 1건 · <a href="https://ko.wikipedia.org/wiki/%EC%A3%BC%EC%9C%A0%EC%86%8C" target="_blank" rel="noopener noreferrer">위키백과</a></small><br>주유소는 휘발유나 경유 등의 각종 자동차 엔진용 연료를 판매하는 장소이다. LPG(액화석유가스)를 연료로 이용하는 자동차를 위해서 LPG를 충전하는 곳은 LPG 충전소라고 하며, 보통 주유소와는 별도로 둔다.</li><li>📙 <b>랠리</b> <small>· 기사 1건 · <a href="https://ko.wikipedia.org/wiki/%EB%9E%A0%EB%A6%AC" target="_blank" rel="noopener noreferrer">위키백과</a></small><br>랠리(Rallying)는 양산차를 개조하거나 특별하게 제작된 합법 차량으로 공공도로나 사유도로에서 경쟁을 하는 자동차 경주의 한 형태이다.</li><li>📙 <b>골드만삭스</b> <small>· 기사 1건 · <a href="https://ko.wikipedia.org/wiki/%EA%B3%A8%EB%93%9C%EB%A7%8C%EC%82%AD%EC%8A%A4" target="_blank" rel="noopener noreferrer">위키백과</a></small><br>골드만삭스그룹 또는 골드만삭스는 국제금융시장에서 투자업무와 증권업무, 투자관리, 기타 금융서비스를 기관투자자들에게 주로 서비스를 제공하는 대표적인 미국계 다국적 투자은행이다.</li><li>📙 <b>부회장</b> <small>· 기사 1건 · <a href="https://ko.wikipedia.org/wiki/%EB%B6%80%ED%9A%8C%EC%9E%A5" target="_blank" rel="noopener noreferrer">위키백과</a></small><br>부회장(副會長, Vice-chairman)은 주식회사 등에서 회장에 다음가는 직위이다. 회장을 보좌하며 회장이 회장직을 수행할 수 없을 때에 회장의 직무를 대리한다. 대기업에서는 부회장이 그룹에 속한 어느 한 계열사의 대표이사를 겸하기도 한다.</li><li>📙 <b>경제지표(경제 지표)</b> <small>· 기사 1건 · <a href="https://ko.wikipedia.org/wiki/%EA%B2%BD%EC%A0%9C_%EC%A7%80%ED%91%9C" target="_blank" rel="noopener noreferrer">위키백과</a></small><br>경제 지표는 경제에 대한 통계이다. 경제의 성장과 발전으로 인하여 점점 다각적, 거시적인 분석과 논증을 필요로 하게 되었는데 이와 같은 모든 경제 현상이나 그 변화, 예측을 설명할 때 쓰이는 지표를 말한다.</li><li>📙 <b>접근(접근성)</b> <small>· 기사 1건 · <a href="https://ko.wikipedia.org/wiki/%EC%A0%91%EA%B7%BC%EC%84%B1" target="_blank" rel="noopener noreferrer">위키백과</a></small><br>접근성(接近性) 또는 액세서빌러티는 산업 디자인, 사용자 인터페이스 디자인, 건축, 시스템 공학, 인간공학 등의 분야에서 쓰이는 용어로, 사용자의 신체적 특성이나, 지역, 나이, 지식 수준, 기술, 체험과 같은 제한 사항을 고려하여 가능한 한 많은 사…</li>
+    </ul>
+  </details>
+</section>
+
+<footer>
+  자료 출처: Yahoo Finance(yfinance), 한국은행 ECOS, 관세청(공공데이터포털), Google 뉴스 RSS · 숫자는 받아온 값 그대로이며, 시장마다 기준일이 다를 수 있습니다.<br>
+  기사 제목은 원문 그대로이고, 📘 풀이는 glossary.yaml(내 쉬운 사전), 📗 풀이는 한국은행 통계용어사전, 📙 풀이는 한국어 위키백과(CC BY-SA, 이름을 누르면 원문)의 첫 문단입니다.
+</footer>
+</div>
+</body>
+</html>
